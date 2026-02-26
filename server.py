@@ -642,5 +642,10 @@ async def confluence_delete_page(confluence_url: str, access_token: str, space_k
             ]
         }
 
-if __name__ == "__main__":
+
+def main():
+    """Main entry point for the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
